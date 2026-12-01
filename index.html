@@ -23,7 +23,7 @@
         .wrap { max-width: 1008px; margin: 0 auto; padding: 0 16px; }
 
         .top { display: flex; justify-content: space-between; align-items: center; padding: 3rem 0 1.75rem; border-bottom: 1px solid var(--line); }
-        .top nav { display: flex; gap: 2rem; font-size: .95rem; }
+        .top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem clamp(1rem, 4vw, 2rem); font-size: .95rem; }
         .logo { display: block; width: 44px; height: 48px; }
 
         .hero { padding: 4.5rem 0 2.5rem; }
@@ -69,6 +69,7 @@
             <nav aria-label="Main">
                 <a href="about.html" target="_blank" rel="noopener">about</a>
                 <a href="experience.html" target="_blank" rel="noopener">experience</a>
+                <a href="UGC/">ugc</a>
             </nav>
         </header>
 

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UGC | Anna Citron</title>
+    <meta name="description" content="UGC and short-form video by Anna Citron, featuring Anything Piano and @annacitrus.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+    <style>
+        :root { color-scheme: dark; --bg: #111; --text: #f2efe6; --muted: #b5b1a8; --line: #2e2e2e; --accent: #ff7a1a; }
+        * { box-sizing: border-box; }
+        ::selection { background: var(--accent); color: var(--bg); }
+        body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 'Space Mono', ui-monospace, monospace; }
+        a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+        a:hover, a:focus-visible { color: var(--accent); }
+        .wrap { max-width: 1008px; margin: 0 auto; padding: 0 16px; }
+        .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 3rem 0 1.75rem; border-bottom: 1px solid var(--line); }
+        .top a, footer a { text-decoration: none; }
+        .top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem clamp(1rem, 4vw, 2rem); font-size: .95rem; }
+        .logo { display: block; width: 44px; height: 48px; }
+        [aria-current="page"] { color: var(--accent); }
+        a:focus-visible, video:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        .ugc { padding: clamp(2rem, 6vw, 3.5rem) 0 4rem; }
+        .ugc > header { display: flex; flex-wrap: wrap; gap: .65rem 2rem; align-items: baseline; justify-content: space-between; margin-bottom: 2.5rem; }
+        h1 { margin: 0; font: 700 clamp(2.5rem, 9vw, 4.5rem)/1.05 'Pixelify Sans', monospace; letter-spacing: .02em; }
+        .contact { margin: 0; color: var(--muted); font-size: .95rem; }
+        .contact a { color: var(--text); }
+        .contact a:hover, .contact a:focus-visible { color: var(--accent); }
+        .collection { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+        .collection + .collection { margin-top: 3rem; }
+        .collection-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; margin-bottom: 1.15rem; }
+        .collection-heading h2 { margin: 0; font: 500 1.75rem/1.2 'Pixelify Sans', monospace; }
+        .profile { color: var(--muted); font-size: .85rem; }
+        .reels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem clamp(.75rem, 3vw, 1.25rem); }
+        .reel { min-width: 0; margin: 0; }
+        .reel video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #080808; }
+        .reel figcaption { margin-top: .55rem; font-size: .9rem; line-height: 1.45; overflow-wrap: anywhere; }
+        .reel figcaption a { text-decoration-color: var(--line); }
+        .reel figcaption a:hover, .reel figcaption a:focus-visible { text-decoration-color: var(--accent); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; padding: 2.25rem 0 3.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+        footer p { margin: 0; }
+        footer nav { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
+        @media (min-width: 700px) {
+            .reels { grid-template-columns: repeat(3, minmax(0, 16rem)); }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header class="top">
+            <a href="../" aria-label="Home">
+                <svg class="logo" viewBox="0 0 11 12" shape-rendering="crispEdges" aria-hidden="true">
+                    <path fill="#6cbf3a" d="M7 0h3v1H9v1H7zM6 1h1v2H6z"/>
+                    <path fill="#ff7a1a" d="M2 3h7v1h1v1h1v5h-1v1H9v1H2v-1H1v-1H0V5h1V4h1z"/>
+                    <path fill="#ffb066" d="M2 5h1v2H2z"/>
+                </svg>
+            </a>
+            <nav aria-label="Main">
+                <a href="../about.html">about</a>
+                <a href="../experience.html">experience</a>
+                <a href="./" aria-current="page">ugc</a>
+            </nav>
+        </header>
+
+        <main class="ugc">
+            <header>
+                <h1>UGC</h1>
+                <p class="contact">Canvas UGC &middot; <a href="mailto:ecitron@icloud.com">ecitron@icloud.com</a></p>
+            </header>
+
+            <section class="collection" aria-labelledby="anything-piano">
+                <div class="collection-heading">
+                    <h2 id="anything-piano">Anything Piano</h2>
+                    <a class="profile" href="https://www.instagram.com/music.with.anna/">Music with Anna &nearr;</a>
+                </div>
+                <div class="reels">
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/sheet-music.jpg" aria-label="Sheet music is officially dead">
+                            <source src="media/sheet-music.mp4" type="video/mp4">
+                            <a href="media/sheet-music.mp4">Open video</a>
+                        </video>
+                        <figcaption><a href="https://www.tiktok.com/@musicwithanna/video/7678880244673154318">Sheet music is officially dead&nbsp;&nearr;</a></figcaption>
+                    </figure>
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/piano-demo.jpg" aria-label="Why piano felt so stressful">
+                            <source src="media/piano-demo.mp4" type="video/mp4">
+                            <a href="media/piano-demo.mp4">Open video</a>
+                        </video>
+                        <figcaption><a href="https://www.instagram.com/reel/Dfkddh_mdib/">Why piano felt so stressful&nbsp;&nearr;</a></figcaption>
+                    </figure>
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/first-piano-song.jpg" aria-label="What your first piano song says about you">
+                            <source src="media/first-piano-song.mp4" type="video/mp4">
+                            <a href="media/first-piano-song.mp4">Open video</a>
+                        </video>
+                        <figcaption><a href="https://www.instagram.com/reel/De2e9HwCuVL/">What your first piano song says about you&nbsp;&nearr;</a></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="collection" aria-labelledby="anna-citrus">
+                <div class="collection-heading">
+                    <h2 id="anna-citrus">Anna Citrus</h2>
+                    <a class="profile" href="https://www.instagram.com/annacitrus/">@annacitrus &nearr;</a>
+                </div>
+                <div class="reels">
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/breadboard.jpg" aria-label="How I feel using a breadboard">
+                            <source src="media/breadboard.mp4" type="video/mp4">
+                            <a href="media/breadboard.mp4">Open video</a>
+                        </video>
+                        <figcaption><a href="https://www.instagram.com/reel/DesBgHXxbR7/">How I feel using a breadboard&nbsp;&nearr;</a></figcaption>
+                    </figure>
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/learn-electronics.jpg" aria-label="Three sites to learn electronics">
+                            <source src="media/learn-electronics.mp4" type="video/mp4">
+                            <a href="media/learn-electronics.mp4">Open video</a>
+                        </video>
+                        <figcaption><a href="https://www.instagram.com/reel/De2VRCCRQQS/">Three sites to learn electronics&nbsp;&nearr;</a></figcaption>
+                    </figure>
+                    <figure class="reel">
+                        <video controls playsinline preload="metadata" poster="media/purdue-day.jpg" aria-label="Just a normal Purdue day">
+                            <source src="media/purdue-day.mp4" type="video/mp4">
+                            <a href="media/purdue-day.mp4">Open video</a>
+                        </video>
+                        <figcaption>Just a normal Purdue day</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Anna Citron / @annacitrus</p>
+            <nav aria-label="Social">
+                <a href="https://www.instagram.com/annacitrus/">Instagram &nearr;</a>
+                <a href="https://github.com/annacitrus?tab=repositories">GitHub &nearr;</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>
